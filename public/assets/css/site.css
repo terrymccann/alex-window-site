@@ -6,7 +6,7 @@ h1,h2,p{margin:0}
 ::selection{background:#0B6BC2;color:#fff}
 :focus-visible{outline:3px solid #0B6BC2;outline-offset:3px;border-radius:6px}
 input,select{caret-color:#0B6BC2;color:#0A1F44}
-@media (max-width:860px){.wide{display:none}.bandtext{background:rgba(255,255,255,.8);border-radius:22px;padding:22px 18px}}
+@media (max-width:860px){.wide{display:none}.bandtext{border-radius:22px}}
 @media (prefers-reduced-motion:reduce){.btn,.card{transition:none}}
 [hidden]{display:none!important}
 img{max-width:100%}
