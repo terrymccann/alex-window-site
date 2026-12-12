@@ -1,0 +1,12 @@
+{
+  "name": "alex-window-site",
+  "private": true,
+  "description": "Website for Alex Affordable Window Cleaning & More (affordablewindowservices.com)",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy"
+  },
+  "devDependencies": {
+    "wrangler": "^4"
+  }
+}
